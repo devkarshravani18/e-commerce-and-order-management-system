@@ -13,17 +13,11 @@ the online ecommerce and order management system is a web base application where
 |ID| user story  |
 |-|-|
 |US-01| as a customer I want to search and filter product so that I can easily find the products I need. |
-
 |US-02| AS a customer I want to add and remove items from my shopping cart, so that I can manage my order before checkout. |
-
 |US-03| AS a customer I want to make secure online payment so that I can complete my purchase safelt. |
-
 |US-04| As a Customer I want to track my orders, so that I can know the current delivery status. |
-
 |US-05| As a store admin I want to add edit and delete product listing so that I can manage the product catalog. |
-
 |US-06| As a store admin I want to receive low-stock alerts so that I can restock product on time. |
-
 |US-07| As a customer I want to give product rating and reviews so that I can share my shopping experience with others |
 |US-08| As a customer I want to request returns and refunds within 7 days of delivery so that I can get a refund for defective products. |
 
