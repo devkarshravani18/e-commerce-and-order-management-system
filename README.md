@@ -10,6 +10,8 @@ the online ecommerce and order management system is a web base application where
 5.Payment Gateway
 6.Customer Support
 ## User Stories
+|ID| user story  |
+|-|-|
 |US-01| as a customer I want to search and filter product so that I can easily find the products I need. |
 
 |US-02| AS a customer I want to add and remove items from my shopping cart, so that I can manage my order before checkout. |
