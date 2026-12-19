@@ -21,65 +21,65 @@ the online ecommerce and order management system is a web base application where
 |US-07| As a customer I want to give product rating and reviews so that I can share my shopping experience with others |
 |US-08| As a customer I want to request returns and refunds within 7 days of delivery so that I can get a refund for defective products. |
 
-** When:** The product stock becomes less than 5 units.
+**When:** The product stock becomes less than 5 units.
 
-** Then:** The system sends a low-stock notification to the store Admin.
+**Then:** The system sends a low-stock notification to the store Admin.
 
 ## 1. Acceptance Criteria (Given–When–Then)
 
 ### US-01: Search and Filter Products
 
 -** Given:** A customer is on the homepage.
--** When:** The customer enters a product name in the search box.
+-**When:** The customer enters a product name in the search box.
 -**Then:** The system displays matching products.
 
 ### US-02: Shopping Cart Management
 
 -** Given:** A customer is viewing an available product.
-- ** When:** The customer clicks the Add to Cart button.
-- ** Then:** The product is added to the shopping cart and the cart count is updated.
+- **When:** The customer clicks the Add to Cart button.
+- **Then:** The product is added to the shopping cart and the cart count is updated.
 
 ### US-03: Secure Online Payment
 
 - ** Given:** A customer has added products to the cart.
-- ** When:** The customer selects a payment method and completes the payment.
-- ** Then:**The system confirms the order and generates an Order ID.
+- **When:** The customer selects a payment method and completes the payment.
+- **Then:**The system confirms the order and generates an Order ID.
 
 ### US-04: Order Tracking
 
 - ** Given:** A customer has successfully placed an order.
-- ** When:** The customer opens the My Orders page.
-- ** Then:** The system displays the current order status and expected delivery date.
+- **When:** The customer opens the My Orders page.
+- **Then:** The system displays the current order status and expected delivery date.
 
 ### US-05: Manage Product Listings
 
 - ** Given:** A Store Admin is logged into the Admin Dashboard.
-- ** When:** The admin adds a new product with valid details.
-- ** Then:** The product is saved and displayed in the product catalog.
+- **When:** The admin adds a new product with valid details.
+- **Then:** The product is saved and displayed in the product catalog.
 
 ### US-06: Low-Stock Alerts
 
 - ** Given:** A product has a minimum stock limit of 5 units.
 
-- ** When:** The product stock becomes less than 5 units.
+- **When:** The product stock becomes less than 5 units.
 
-- ** Then:** The system sends a low-stock notification to the Store Admin.
+- **Then:** The system sends a low-stock notification to the Store Admin.
 
 ### US-07: Product Ratings and Reviews
 
 - ** Given:** A customer has purchased and received a product.
 
-- ** When:** The customer submits a rating and review.
+- **When:** The customer submits a rating and review.
 
-- ** Then:** The system saves and displays the review.
+- **Then:** The system saves and displays the review.
 
 ### US-08: Return and Refund
 
 - ** Given:**  A customer has received a product within the last 7 days.
 
-- ** When:** The customer submits a valid return request.
+- **When:** The customer submits a valid return request.
 
-- ** Then:**  The system registers the return request and displays its status..
+- **Then:**  The system registers the return request and displays its status..
 
 
 ## 6. Definition of Ready (DoR)
